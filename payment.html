@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FlyBuy | Payment</title>
+  <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+  <div class="payment-wrapper">
+
+    <!-- Image Section -->
+    <div class="payment-image">
+      <h2>FlyBuy Secure Payment</h2>
+      <p>Your drone is just one step away ✈️</p>
+    </div>
+
+    <!-- Payment Form Section -->
+    <div class="payment-container">
+      <h1>Payment Details</h1>
+ <form action="confirm.html">
+      <form class="payment-form">
+
+        <!-- Payment Methods -->
+        <div class="payment-methods">
+          <h3>Select Payment Method</h3>
+
+          <label>
+            <input type="radio" name="method" checked>
+            Credit / Debit Card
+          </label>
+
+          <label>
+            <input type="radio" name="method">
+            UPI (Google Pay / PhonePe)
+          </label>
+
+          <label>
+            <input type="radio" name="method">
+            Net Banking
+          </label>
+
+          <label>
+            <input type="radio" name="method">
+            Cash on Delivery
+          </label>
+        </div>
+
+        <!-- Card Details -->
+        <div class="input-group">
+          <label>Card Holder Name</label>
+          <input type="text" placeholder="John Doe">
+        </div>
+
+        <div class="input-group">
+          <label>Card Number</label>
+          <input type="text" placeholder="1234 5678 9012 3456">
+        </div>
+
+        <div class="row">
+          <div class="input-group">
+            <label>Expiry</label>
+            <input type="text" placeholder="MM/YY">
+          </div>
+
+          <div class="input-group">
+            <label>CVV</label>
+            <input type="password" placeholder="123">
+          </div>
+        </div>
+
+        <button class="pay-btn">Pay Securely</button>
+        
+
+      </form>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
